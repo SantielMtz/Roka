@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Comercial - Roka Hidrosanitarios</title>
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #003d82;
+            --accent: #ff6b00;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #fff;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .proposal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .proposal-card {
+            background-color: var(--light);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .proposal-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .proposal-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .proposal-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .proposal-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .proposal-card ul li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .color-item {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .price-card {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-right: 15px;
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .proposal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Propuesta Comercial</h1>
+            <p>Desarrollo de Sitio Web para Roka - Especialistas en Productos Hidrosanitarios</p>
+        </div>
+    </header>
+
+    <section id="proposal">
+        <div class="container">
+            <div class="section-title">
+                <h2>1. Propuesta de Valor</h2>
+            </div>
+            <div class="proposal-card">
+                <h3>Desarrollo de Landing Page Profesional</h3>
+                <p>Creación de una landing page moderna, responsive y optimizada para conversiones que muestre los productos hidrosanitarios de Roka, con especial énfasis en la marca ACO.</p>
+                <ul>
+                    <li>Diseño atractivo y profesional</li>
+                    <li>Totalmente responsive (adaptable a móviles)</li>
+                    <li>Optimizada para motores de búsqueda (SEO)</li>
+                    <li>Integración de formularios de contacto</li>
+                    <li>Galería de productos destacados</li>
+                    <li>Sección de testimonios de clientes</li>
+                    <li>Integración con redes sociales</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>2. Ventajas de un Sitio Web Profesional</h2>
+            </div>
+            <div class="proposal-grid">
+                <div class="proposal-card">
+                    <h3>Presencia Digital 24/7</h3>
+                    <p>Su negocio estará disponible en línea las 24 horas del día, los 7 días de la semana, permitiendo que clientes potenciales lo encuentren en cualquier momento.</p>
+                </div>
+                <div class="proposal-card">
+                    <h3>Credibilidad y Profesionalismo</h3>
+                    <p>Un sitio web bien diseñado transmite confianza y establece a Roka como una empresa seria y confiable en el sector hidrosanitario.</p>
+                </div>
+                <div class="proposal-card">
+                    <h3>Generación de Leads Cualificados</h3>
+                    <p>Atraerá clientes interesados específicamente en productos hidrosanitarios, aumentando la tasa de conversión y reduciendo costos de marketing.</p>
+                </div>
+                <div class="proposal-card">
+                    <h3>Diferenciación Competitiva</h3>
+                    <p>Se destacará frente a competidores con presencia digital limitada, especialmente al enfatizar la especialización en productos ACO.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="considerations">
+        <div class="container">
+            <div class="section-title">
+                <h2>3. Consideraciones y Soluciones</h2>
+            </div>
+            <div class="proposal-grid">
+                <div class="proposal-card">
+                    <h3>Análisis de Competencia</h3>
+                    <p>He investigado a competidores en el sector hidrosanitario y he identificado las mejores prácticas para implementar en el sitio de Roka:</p>
+                    <ul>
+                        <li>Destacar productos estrella (ACO)</li>
+                        <li>Incluir especificaciones técnicas detalladas</li>
+                        <li>Mostrar casos de éxito y aplicaciones</li>
+                        <li>Ofrecer asesoramiento técnico especializado</li>
+                    </ul>
+                </div>
+                <div class="proposal-card">
+                    <h3>Optimización para Conversiones</h3>
+                    <p>Implementaré estrategias probadas para maximizar las conversiones:</p>
+                    <ul>
+                        <li>Llamadas a la acción estratégicamente ubicadas</li>
+                        <li>Formularios de contacto optimizados</li>
+                        <li>Testimonios y casos de éxito visibles</li>
+                        <li>Tiempos de carga rápidos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="content" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>4. Contenido Recomendado</h2>
+            </div>
+            <div class="proposal-card">
+                <h3>Investigación de Mercado y Contenido Específico</h3>
+                <p>Basado en mi investigación del sector hidrosanitario, recomiendo incluir:</p>
+                
+                <h4>Contenido sobre Productos ACO:</h4>
+                <ul>
+                    <li>Ventajas técnicas de los sistemas de drenaje ACO</li>
+                    <li>Comparativas con productos de la competencia</li>
+                    <li>Especificaciones técnicas detalladas</li>
+                    <li>Guías de instalación y mantenimiento</li>
+                    <li>Casos de aplicación en diferentes entornos</li>
+                </ul>
+                
+                <h4>Contenido Educativo:</h4>
+                <ul>
+                    <li>Artículos sobre soluciones hidrosanitarias</li>
+                    <li>Consejos para seleccionar productos adecuados</li>
+                    <li>Tendencias en el sector de la construcción</li>
+                    <li>Normativas y estándares de calidad</li>
+                </ul>
+                
+                <h4>Elementos de Confianza:</h4>
+                <ul>
+                    <li>Certificaciones y garantías de productos</li>
+                    <li>Testimonios de clientes satisfechos</li>
+                    <li>Proyectos realizados con fotos</li>
+                    <li>Alianzas con marcas reconocidas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="structure">
+        <div class="container">
+            <div class="section-title">
+                <h2>5. Estructura Propuesta</h2>
+            </div>
+            <div class="proposal-card">
+                <h3>Arquitectura de la Información</h3>
+                <ul>
+                    <li><strong>Inicio:</strong> Presentación impactante con productos destacados y llamadas a la acción</li>
+                    <li><strong>Nosotros:</strong> Historia, misión, visión y equipo de Roka</li>
+                    <li><strong>Productos ACO:</strong> Catálogo completo con filtros por categorías</li>
+                    <li><strong>Otras Marcas:</strong> Productos complementarios de otras marcas</li>
+                    <li><strong>Proyectos:</strong> Galería de instalaciones y casos de éxito</li>
+                    <li><strong>Asesoría Técnica:</strong> Información sobre servicios de consultoría</li>
+                    <li><strong>Blog/Recursos:</strong> Contenido educativo sobre soluciones hidrosanitarias</li>
+                    <li><strong>Contacto:</strong> Formulario, ubicación y datos de contacto</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="design" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>6. Propuesta de Diseño - Look & Feel</h2>
+            </div>
+            <div class="proposal-card">
+                <h3>Paleta de Colores Identificada en tu Landing Page</h3>
+                <p>Basado en el análisis de tu página actual, he identificado la siguiente paleta de colores:</p>
+                
+                <div class="color-palette">
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: #0056b3;"></div>
+                        <p>Azul Principal<br>#0056b3</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: #003d82;"></div>
+                        <p>Azul Secundario<br>#003d82</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: #ff6b00;"></div>
+                        <p>Naranja Acento<br>#ff6b00</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: #f8f9fa; border: 1px solid #ddd;"></div>
+                        <p>Fondo Claro<br>#f8f9fa</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: #212529;"></div>
+                        <p>Texto Oscuro<br>#212529</p>
+                    </div>
+                </div>
+                
+                <h4>Recomendaciones de Diseño:</h4>
+                <ul>
+                    <li>Mantener la identidad visual existente para consistencia de marca</li>
+                    <li>Utilizar el azul para transmitir confianza y profesionalismo</li>
+                    <li>Emplear el naranja para llamadas a la acción y elementos destacados</li>
+                    <li>Diseño limpio con buen espaciado para mejorar la legibilidad</li>
+                    <li>Fotografías de alta calidad de productos e instalaciones</li>
+                    <li>Iconografía consistente para mejorar la experiencia de usuario</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>7. Inversión</h2>
+            </div>
+            <div class="price-card">
+                <h3>Landing Page Profesional</h3>
+                <p>Desarrollo completo incluyendo diseño, programación y optimización</p>
+                <div class="price">$800 - $1,200 USD</div>
+                <p>Dependiendo de la complejidad y contenido adicional requerido</p>
+                <ul style="text-align: left; margin-top: 20px;">
+                    <li>Diseño responsive y moderno</li>
+                    <li>Optimización SEO básica</li>
+                    <li>Formularios de contacto funcionales</li>
+                    <li>Integración con redes sociales</li>
+                    <li>Hasta 3 revisiones de diseño</li>
+                    <li>Capacitación para actualizar contenido</li>
+                    <li>Soporte técnico por 30 días</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>8. Contacto</h2>
+            </div>
+            <div class="proposal-card">
+                <h3>¿Listo para impulsar su negocio con una presencia digital profesional?</h3>
+                <p>Póngase en contacto conmigo para discutir los detalles de su proyecto y recibir una cotización personalizada.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>tu.email@ejemplo.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <h4>Sitio Web</h4>
+                            <p>www.tusitio.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Propuesta comercial para Roka - Especialistas en Productos Hidrosanitarios</p>
+            <p>© 2023 - Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
